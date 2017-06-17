@@ -8,6 +8,7 @@ Welcome to the budget-tracker wiki!
 4. NPM
 5. Babel (For transpiling ES6 to Es5 and lower for older browsers)
 6. Docker (Container)
+7. Node.js
 
 **Back end**
 
