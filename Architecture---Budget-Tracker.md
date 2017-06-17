@@ -6,6 +6,8 @@ Welcome to the budget-tracker wiki!
 2. SASS
 3. Gulp
 4. NPM
+5. Babel (For transpiling ES6 to Es5 and lower for older browsers)
+6. Docker (Container)
 
 **Back end**
 
